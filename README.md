@@ -16,8 +16,7 @@ A small student project demonstrating account registration, login, and a sample 
 |---|---|
 | ![Login page](login.png) | ![Demo booking form](booking.png) |
 
-<details>
-<summary>More screenshots: successful actions</summary>
+
 
 ### Registration success
 
@@ -51,7 +50,7 @@ A small student project demonstrating account registration, login, and a sample 
 
 ![Safety guidelines](safety-guidelines.png)
 
-</details>
+
 
 ## Features
 
@@ -64,7 +63,6 @@ A small student project demonstrating account registration, login, and a sample 
 
 Java 17+, JSP, Apache Tomcat 11, MySQL 8, MySQL Connector/J, HTML, CSS, and JavaScript.
 
-<details>
 <summary>Run locally on Windows</summary>
 
 ### Requirements
@@ -94,7 +92,6 @@ $env:LPG_DB_PASSWORD = "your_mysql_password"</code></pre>
 
 The environment variables apply to Tomcat when it is started from that PowerShell window. Do not commit real database credentials.
 
-</details>
 
 ## Limitations
 
