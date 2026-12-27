@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>LPG Connect - Academic Demo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="portal">
+    <header class="site-header">
+        <h1>LPG Connect - Academic Demo</h1>
+        <p>Student project demonstration - not an official LPG or government service</p>
+        <p class="notice">Demo only: no real Aadhaar, subsidy, or bank services are connected.</p>
+    </header>
+    <div class="portal-layout">
+        <nav class="site-nav" aria-label="Main menu">
+            <h2>Menu</h2>
+            <a href="home_content.html" target="content_window">Home</a>
+            <a href="login.html" target="content_window">Login</a>
+            <a href="register.html" target="content_window">New User Registration</a>
+            <a href="Price_Chart.html" target="content_window">Check Prices</a>
+            <a href="Safety_Guidelines.html" target="content_window">Safety Guidelines</a>
+        </nav>
+        <main class="portal-content">
+            <iframe name="content_window" title="LPG Connect page" src="home_content.html" loading="eager"></iframe>
+        </main>
+    </div>
+    <footer class="site-footer">Academic project demo - not affiliated with a government department or LPG provider.</footer>
+    <script>
+        (function () {
+            const frame = document.querySelector('iframe[name="content_window"]');
+            const storageKey = "lpgConnectCurrentPage";
+            const allowedPages = new Set([
+                "home_content.html", "login.html", "register.html",
+                "Price_Chart.html", "Safety_Guidelines.html",
+                "dashboard.jsp", "booking.jsp"
+            ]);
+
+            function getAllowedPage(url) {
+                try {
+                    const parsed = new URL(url, window.location.href);
+                    if (parsed.origin !== window.location.origin) return null;
+                    const fileName = parsed.pathname.substring(parsed.pathname.lastIndexOf("/") + 1);
+                    if (!allowedPages.has(fileName)) return null;
+                    return parsed.pathname + parsed.search;
+                } catch (error) {
+                    return null;
+                }
+            }
+
+            const savedPage = sessionStorage.getItem(storageKey);
+            const safeSavedPage = savedPage ? getAllowedPage(savedPage) : null;
+            if (safeSavedPage) frame.src = safeSavedPage;
+
+            frame.addEventListener("load", function () {
+                try {
+                    const currentPage = getAllowedPage(frame.contentWindow.location.href);
+                    if (currentPage) sessionStorage.setItem(storageKey, currentPage);
+                } catch (error) {
+                    // Keep the default home page if a frame page cannot be read.
+                }
+            });
+        }());
+    </script>
+</body>
+</html>

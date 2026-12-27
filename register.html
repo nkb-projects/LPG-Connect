@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Registration - LPG Connect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="page-card form-card">
+        <h1>New User Registration</h1>
+        <p class="muted">Use fictional details for this academic demo.</p>
+        <form action="registerProcess.jsp" method="post">
+            <label for="uname">Full name</label>
+            <input id="uname" type="text" name="uname" minlength="2" maxlength="100" autocomplete="name" required>
+            <label for="mobile">Mobile number</label>
+            <input id="mobile" type="tel" name="mobile" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" autocomplete="tel-national" required>
+            <label for="state">State</label>
+            <select id="state" name="state" required>
+                <option value="Telangana">Telangana</option>
+                <option value="Andhra Pradesh">Andhra Pradesh</option>
+                <option value="Maharashtra">Maharashtra</option>
+                <option value="Karnataka">Karnataka</option>
+                <option value="Tamil Nadu">Tamil Nadu</option>
+            </select>
+            <label for="pass">Password</label>
+            <input id="pass" type="password" name="pass" minlength="8" maxlength="128" autocomplete="new-password" required>
+            <label for="cpass">Confirm password</label>
+            <input id="cpass" type="password" name="cpass" minlength="8" maxlength="128" autocomplete="new-password" required>
+            <p class="muted">Use at least 8 characters, including a letter and a number.</p>
+            <button type="submit">Register</button>
+        </form>
+        <p>Already registered? <a href="login.html">Log in</a>.</p>
+    </main>
+</body>
+</html>
