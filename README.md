@@ -16,40 +16,21 @@ A small student project demonstrating account registration, login, and a sample 
 |---|---|
 | ![Login page](login.png) | ![Demo booking form](booking.png) |
 
+| Registration Success | Login success |
+|---|---|
+| ![Registration success page](registration-success.png) | ![Login success page](login-success.png) |
 
+| Sample dashboard details | Booking success |
+|---|---|
+| ![Sample dashboard details](dashboard-sample-details.png) | ![Booking success message](booking-success.png) |
 
-### Registration success
+| Price chart | Safety guidelines |
+|---|---|
+| ![Price chart](price-chart.png) | ![Safety guidelines](safety-guidelines.png) |
 
-![Registration success message](registration-success.png)
-
-### Booking success
-
-![Booking success message](booking-success.png)
-
-### Logout success
-
-![Logout success message](logout-success.png)
-
-### Login success
-
-![Login success message](login-success.png)
-
-### Sample dashboard details
-
-![Sample dashboard details](dashboard-sample-details.png)
-
-### Logout confirmation
-
-![Logout confirmation message](logout-confirmation.png)
-
-### Price chart
-
-![Price chart](price-chart.png)
-
-### Safety guidelines
-
-![Safety guidelines](safety-guidelines.png)
-
+| Logout confirmation | Logout success |
+|---|---|
+| ![Logout confirmation message](logout-confirmation.png) | ![Logout success message](logout-success.png) |
 
 
 ## Features
@@ -63,7 +44,7 @@ A small student project demonstrating account registration, login, and a sample 
 
 Java 17+, JSP, Apache Tomcat 11, MySQL 8, MySQL Connector/J, HTML, CSS, and JavaScript.
 
-<summary>Run locally on Windows</summary>
+Run locally on Windows
 
 ### Requirements
 
