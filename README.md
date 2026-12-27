@@ -10,46 +10,46 @@ A small student project demonstrating account registration, login, and a sample 
 
 | Home | Registration |
 |---|---|
-| ![Home page](screenshots/home.png) | ![Registration page](screenshots/registration.png) |
+| ![Home page](home.png) | ![Registration page](registration.png) |
 
 | Login | Demo booking |
 |---|---|
-| ![Login page](screenshots/login.png) | ![Demo booking form](screenshots/booking.png) |
+| ![Login page](login.png) | ![Demo booking form](booking.png) |
 
 <details>
 <summary>More screenshots: successful actions</summary>
 
 ### Registration success
 
-![Registration success message](screenshots/registration-success.png)
+![Registration success message](registration-success.png)
 
 ### Booking success
 
-![Booking success message](screenshots/booking-success.png)
+![Booking success message](booking-success.png)
 
 ### Logout success
 
-![Logout success message](screenshots/logout-success.png)
+![Logout success message](logout-success.png)
 
 ### Login success
 
-![Login success message](screenshots/login-success.png)
+![Login success message](login-success.png)
 
 ### Sample dashboard details
 
-![Sample dashboard details](screenshots/dashboard-sample-details.png)
+![Sample dashboard details](dashboard-sample-details.png)
 
 ### Logout confirmation
 
-![Logout confirmation message](screenshots/logout-confirmation.png)
+![Logout confirmation message](logout-confirmation.png)
 
 ### Price chart
 
-![Price chart](screenshots/price-chart.png)
+![Price chart](price-chart.png)
 
 ### Safety guidelines
 
-![Safety guidelines](screenshots/safety-guidelines.png)
+![Safety guidelines](safety-guidelines.png)
 
 </details>
 
